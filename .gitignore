@@ -8,5 +8,7 @@ dist/
 mlflow.db
 mlruns/
 data/
-checkpoints/
+checkpoints/base_cnn/
+checkpoints/mobilenet_v3_small/ckpt_ep09_f1_0.8859.pt
+checkpoints/mobilenet_v3_large/
 .vscode/

@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+.vscode/
+data/
+mlruns/
+mlflow.db
+notebooks/
+docs/
+checkpoints/base_cnn/
+checkpoints/mobilenet_v3_large/
+src/cleaning/
+src/plots/
