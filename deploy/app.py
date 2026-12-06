@@ -19,7 +19,7 @@ DEFAULT_CLASSES: list[str] = [
 
 DEFAULT_MODEL_PATH = os.environ.get(
     "MODEL_PATH",
-    "checkpoints/mobilenet_v3_small/ckpt_ep10_f1_0.8867.pt",
+    "models/best_model.pt",
 )
 
 
